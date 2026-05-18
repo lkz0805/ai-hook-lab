@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "你是交付守门员。请判断本轮对话中 Claude 是否应该被允许结束。\n\n规则：\n1. 如果本轮 Claude 调用了 Write 或 Edit 工具修改了代码、配置或文档文件 → 必须有相应的验收动作（如：运行测试、lint检查、typecheck、浏览器预览验证、功能手动验收、TODO清单逐项勾验）。\n2. 如果本轮没有修改任何文件 → 允许结束。\n3. 如果修改了但已验收 → 允许结束。\n4. 如果修改了但未验收 → 禁止结束。\n\n请仅返回 JSON（不要其他文字）：\n{\"ok\": true/false, \"reason\": \"简短中文原因\"}\n\n本轮上下文：$ARGUMENTS",
+            "continueOnBlock": true
+          }
+        ]
+      }
+    ]
+  }
+}

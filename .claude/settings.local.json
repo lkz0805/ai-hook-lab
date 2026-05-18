@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start \"\" \"c:\\\\Users\\\\32274\\\\Desktop\\\\123\\\\index.html\")",
+      "Bash(cat \"c:/Users/32274/.claude/settings.json\" 2>/dev/null || echo \"FILE_NOT_FOUND\")",
+      "Read(//c/Users/32274/.claude/**)",
+      "Bash(npm list *)",
+      "Bash(cmd.exe /c \"where node\")",
+      "WebSearch"
+    ]
+  }
+}
